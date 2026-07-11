@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Open Source**
 
-- 📫 How to reach me **theodoromimura1@gmail.com**
+- 📫 How to reach me **theomeme21@gmail.com**
 
 <h3 align="left">Connect with me: https://www.linkedin.com/in/theodoro-mimura/</h3>
 <p align="left">
