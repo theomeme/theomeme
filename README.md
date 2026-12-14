@@ -2,8 +2,7 @@
 
 ### Hi, I'm Theodoro.
 
-Software Engineer at **CI&T** in Brazil.<br>
-I build apps and n8n workflows so our Internal Controls team can handle more work with fewer manual steps.
+AI Engineer at **CI&T** in Brazil.
 
 [LinkedIn](https://www.linkedin.com/in/theodoro-mimura/) &middot; [HackerRank](https://www.hackerrank.com/theomeme21)
 
