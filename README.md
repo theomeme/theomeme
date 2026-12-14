@@ -2,7 +2,7 @@
 
 ### Hi, I'm Theodoro.
 
-I'm a junior software engineer at **CI&T** in Brazil. I build AI agents for internal controls.
+I'm a Software Engineer at **CI&T** in Brazil. I build AI agents for internal controls.
 
 [LinkedIn](https://www.linkedin.com/in/theodoro-mimura/) &middot; [HackerRank](https://www.hackerrank.com/theomeme21)
 
